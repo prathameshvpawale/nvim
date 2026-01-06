@@ -1,0 +1,58 @@
+# .gitignore for Neovim configuration
+# ----------------------------------
+
+# --- OS files ---
+.DS_Store
+Thumbs.db
+
+# --- Vim/Neovim swap, backup and undo ---
+*.swp
+*.swo
+*.swn
+*.un~
+
+# Session files, swap/backup/undo dirs (if you create them locally)
+session.vim
+swap/
+backup/
+undo/
+
+# --- Caches and temp ---
+.cache/
+tmp/
+*.log
+
+# --- Plugin manager / runtime generated files ---
+node_modules/
+pack/*/start/
+pack/*/opt/
+after/
+
+# Note: `lazy-lock.json` is usually committed to lock plugin versions. Uncomment the following line to ignore it if you prefer.
+lazy-lock.json
+
+# --- Language / env artifacts ---
+venv/
+.env
+__pycache__/
+*.pyc
+
+# --- Editor / IDE ---
+.vscode/
+.idea/
+*.sublime-workspace
+*.sublime-project
+
+# --- Secrets / keys ---
+*.pem
+*.key
+*.crt
+*.p12
+.env.local
+
+# --- Misc ---
+tags
+ctags
+
+# If you have any other local files (like API keys, exported settings, or local only scripts), add them here.
+# End of .gitignore
